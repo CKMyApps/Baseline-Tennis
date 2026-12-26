@@ -2,7 +2,7 @@
 'use strict';
 const SCOPE = new URL(self.registration.scope);
 const CACHE_PREFIX = "ckmyapps-pwa-baseline-tennis-" + SCOPE.pathname + ':';
-const CACHE = CACHE_PREFIX + "v1-48f2922f5bdb";
+const CACHE = CACHE_PREFIX + "v2-48f2922f5bdb";
 const SHELL = new URL('index.html', SCOPE).href;
 const STATIC = new Set(["index.html","manifest.webmanifest","icons/icon-32.png","icons/icon-180.png","icons/icon-192.png","icons/icon-512.png"].map(p => new URL(p, SCOPE).href));
 self.addEventListener('install', event => {
